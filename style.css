@@ -2,8 +2,8 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
-    color: #222222;
-    background-color: #f4f6f9;
+    color: #4b0082; 
+    background-color: #f8f5fc;
     max-width: 850px;
     margin: 40px auto;
     padding: 0 20px;
@@ -15,7 +15,7 @@ header {
     background-color: #ffffff;
     padding: 30px 20px;
     border-radius: 8px;
-    border-top: 5px solid #d22030; /* CSUN Red accent */
+    border-top: 5px solid #6a0dad; 
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
     margin-bottom: 25px;
 }
@@ -25,17 +25,17 @@ header {
     height: 150px;
     object-fit: cover;
     border-radius: 50%;
-    border: 3px solid #d22030;
+    border: 3px solid #6a0dad;
     margin-bottom: 10px;
 }
 
 h1 {
     margin: 10px 0 5px;
-    color: #111111;
+    color: #4b0082;
 }
 
 .subtitle {
-    color: #555555;
+    color: #7b2cbf;
     font-size: 1rem;
     margin: 0;
 }
@@ -50,8 +50,8 @@ section {
 }
 
 h2 {
-    color: #d22030;
-    border-bottom: 1px solid #e0e0e0;
+    color: #6a0dad;
+    border-bottom: 1px solid #e0d4f0;
     padding-bottom: 6px;
     margin-top: 0;
 }
@@ -72,25 +72,25 @@ table {
 }
 
 th, td {
-    border: 1px solid #cccccc;
+    border: 1px solid #d4c4e8;
     padding: 10px 12px;
     text-align: left;
 }
 
 th {
-    background-color: #2c3e50;
-    color: #ffffff;
-    font-weight: bold; /* Explicitly bold headers */
+    background-color: #5a189a; 
+    color: #ffffff;            
+    font-weight: bold;
 }
 
 tr:nth-child(even) {
-    background-color: #f9fafb;
+    background-color: #f4eefc;
 }
 
 /* Footer */
 footer {
     text-align: center;
     font-size: 0.9rem;
-    color: #666666;
+    color: #7b2cbf;
     margin-top: 30px;
 }
