@@ -1,0 +1,96 @@
+/* General Page Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #f4f6f9;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Header & Portrait */
+header {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 30px 20px;
+    border-radius: 8px;
+    border-top: 5px solid #d22030; /* CSUN Red accent */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.portrait {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #d22030;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin: 10px 0 5px;
+    color: #111111;
+}
+
+.subtitle {
+    color: #555555;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Content Sections */
+section {
+    background-color: #ffffff;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #d22030;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 6px;
+    margin-top: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #2c3e50;
+    color: #ffffff;
+    font-weight: bold; /* Explicitly bold headers */
+}
+
+tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666666;
+    margin-top: 30px;
+}
